@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../image/Logo.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+        <path fill="currentColor"
+            d="M12 4a4 4 0 0 1 4 4a4 4 0 0 1-4 4a4 4 0 0 1-4-4a4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4Z" />
+    </svg>
+    <title>Arinze Daniel||ViroCode</title>
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+
+        :root {
+
+
+            /* ============colors================== */
+            --firstbgColor: rgb(7, 8, 24);
+            --bgColor: #070818;
+            --btnColor: #4DD3EB;
+            --textColor: rgb(231, 223, 207);
+            --paragraphColor: #C1C1C4;
+            --heroColor: #001528;
+            --rareColor: rgb(52, 57, 53);
+            --paraFont: "Winky Rough", sans-serif;
+            --oddFont: "Poppins", sans-serif;
+            --secondParaFont: "Josefin Sans", sans-serif;
+            --themeColor: black;
+            --containerThemeBg: #ccc;
+
+
+            /* ==============fonts=========================== */
+            --poppins: "Poppins", sans-serif;
+            --winkky: "Winky Rough", sans-serif;
+            --roboto: "Roboto", sans-serif;
+
+
+        }
+
+
+        #webloader {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            z-index: 3000;
+            background-color: var(--bgColor);
+        }
+
+        .loader {
+            width: 48px;
+            height: 48px;
+            border-radius: 100%;
+            display: inline-block;
+            border-top: 4px solid #FFF;
+            border-right: 4px solid transparent;
+            box-sizing: border-box;
+            animation: rotation .9s linear infinite;
+        }
+
+        .loader::after {
+
+            content: '';
+            box-sizing: border-box;
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 48px;
+            height: 48px;
+            border-radius: 100%;
+            border-bottom: 4px solid var(--btnColor);
+            border-left: 4px solid transparent;
+        }
+
+        @keyframes rotation {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+
+        body {
+
+            background-color: var(--bgColor);
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100vh;
+        }
+
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            background-color: gray;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .container h2 {
+            font-size: 2rem;
+            font-family: var(--roboto);
+            color: red;
+        }
+
+        .container p {
+            font-size: 16px;
+            font-weight: 700;
+            color: #fff;
+            font-family: var(--poppins);
+        }
+
+        .container .tool-image img {
+            height: 140px;
+            animation: swing 3s alternate ease-in-out infinite;
+        }
+
+        @keyframes swing {
+
+            0%,
+            100% {
+                transform: translateY(25px);
+            }
+            
+            50% {
+                transform: translateY(-25px);
+            }
+            25%{
+                transform: translateX(-25px);
+            }
+        }
+
+        .home {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .home a button {
+            width: 100px;
+            height: 25px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- =============webloader=============== -->
+    <div id="webloader">
+        <span class="loader" id="preloader"></span>
+    </div>
+    <div class="container">
+        <div class="tool-image">
+            <img src="../image/spanner.png">
+        </div>
+        <h2>oops!</h2>
+        <p>This Site is Currently Under Maintenace</p>
+        <div class="home">
+            <a href="../index.html#portfolio"><button>Back</button></a>
+            <a href="account.html"><button>support me</button></a>
+        </div>
+    </div>
+
+
+
+
+
+    <script>
+        window.addEventListener("load", function () {
+            let preloader = document.getElementById("webloader");
+            let content = document.getElementById("content");
+
+            setTimeout(() => {
+                // HIDE THE PRELOADER
+                preloader.style.display = "none";
+                // SHOW MY CONTENTS
+                content.style.display = "block";
+            }, 2000);
+
+        });
+
+
+    </script>
+</body>
+
+</html>
